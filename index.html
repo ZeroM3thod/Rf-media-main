@@ -882,6 +882,36 @@ html.landing-active,html.landing-active body{background:#071b50!important;color:
 #landing-view .lp-cert-full .lp-cert-kicker{font-size:11px;letter-spacing:.08em}
  #landing-view .lp-cert-full .lp-cert-body strong{font-size:22px;margin-bottom:8px;line-height:1.3}
  #landing-view .lp-cert-full .lp-cert-rule{margin:10px 0 14px}
+ /* Logged-in home: quieter hierarchy, less decorative motion */
+ #home-panel{font-family:'Plus Jakarta Sans','Hind Siliguri','Cairo',system-ui,sans-serif;--home-line:rgba(148,172,210,.16)}
+ #home-panel .pw-hero-banner-container{border:1px solid var(--home-line)!important;border-radius:12px!important;box-shadow:none!important}
+ #home-panel .pw-banner-slide{border-radius:12px}
+ #home-panel .pw-holo-scan,#home-panel .pw-team-streak-top,#home-panel .pw-team-streak-bottom,#home-panel .pw-team-particle-1,#home-panel .pw-team-particle-2,#home-panel .pw-team-particle-3,#home-panel .pw-team-particle-4{display:none!important}
+ #home-panel .home-shortcut-card{min-height:100px;padding:14px 8px 12px!important;background:#0a1730!important;border:1px solid var(--home-line)!important;border-radius:10px!important;box-shadow:none!important;transition:border-color .16s,background .16s!important}
+ #home-panel .home-shortcut-card:hover{background:#0e1d3a!important;border-color:rgba(148,172,210,.35)!important}
+ #home-panel .home-shortcut-card:active{transform:translateY(1px)!important}
+ #home-panel .home-shortcut-card>div{width:42px!important;height:42px!important;margin-bottom:9px!important;background:transparent!important;box-shadow:none!important}
+ #home-panel .home-shortcut-card>div svg{width:24px!important;height:24px!important}
+ #home-panel .home-shortcut-card>div{border:1px solid var(--home-line)!important;border-radius:9px!important}
+ #home-panel .home-shortcut-card:nth-child(1)>div{background:rgba(196,151,72,.10)!important;border-color:rgba(196,151,72,.22)!important}
+ #home-panel .home-shortcut-card:nth-child(1)>div svg{stroke:#d5ad62!important}
+ #home-panel .home-shortcut-card:nth-child(2)>div{background:rgba(67,166,133,.10)!important;border-color:rgba(67,166,133,.22)!important}
+ #home-panel .home-shortcut-card:nth-child(2)>div svg{stroke:#6fc4a4!important}
+ #home-panel .home-shortcut-card:nth-child(3)>div{background:rgba(91,143,205,.11)!important;border-color:rgba(91,143,205,.24)!important}
+ #home-panel .home-shortcut-card:nth-child(3)>div svg{stroke:#83ade0!important}
+ #home-panel .home-members-icon{display:inline-flex;width:18px;height:18px;align-items:center;justify-content:center;color:#a9bddb}
+ #home-panel .home-members-icon svg{width:18px;height:18px}
+ #home-panel .home-mission-card .mission-brand{filter:grayscale(.55);opacity:.82}
+ #home-panel .home-section-heading{padding:12px 2px!important;border-radius:0!important;border-bottom:1px solid var(--home-line)!important;background:transparent!important}
+ #home-panel .home-section-heading>span{font-size:18px!important;opacity:.55}
+ #home-panel .home-mission-card{min-height:72px;border:1px solid var(--home-line)!important;border-radius:10px!important;background:#0a1730!important;box-shadow:none!important;transition:border-color .16s,background .16s!important}
+ #home-panel .home-mission-card:hover{border-color:rgba(148,172,210,.38)!important;background:#0e1d3a!important}
+ #home-panel .home-member-list{border:1px solid var(--home-line)!important;border-radius:10px!important;background:#0a1730!important;padding:0 12px}
+ #home-panel .home-member-avatar{filter:grayscale(1);font-size:18px}
+ #home-panel .home-member-badge{color:#86d6b0!important;background:rgba(43,132,93,.12)!important;border-radius:5px!important;box-shadow:none!important}
+ #home-panel .home-cert-card{border-radius:10px!important;box-shadow:none!important}
+ #home-panel .home-cert-card::after{display:none!important}
+ @media(prefers-reduced-motion:reduce){#home-panel *,#home-panel *::before,#home-panel *::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
  /* Calm, editorial landing-page finish */
  #landing-view{font-family:'Plus Jakarta Sans','Hind Siliguri','Cairo',system-ui,sans-serif;line-height:1.65}
  #landing-view .w{max-width:1040px}
@@ -2116,9 +2146,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
               <!-- Card 1: ভিআইপি এলাকা -->
               <button type="button" class="home-shortcut-card group flex flex-col items-center justify-center pt-4 pb-3.5 px-2 rounded-2xl bg-[#081637]/95 border border-[#162e5e] hover:border-[#35c6e7]/50 active:scale-95 transition-all duration-200 cursor-pointer shadow-lg" data-panel="vip" aria-label="ভিআইপি এলাকা">
                 <div class="w-13 h-13 sm:w-14 sm:h-14 rounded-2xl bg-[#222631] flex items-center justify-center mb-2.5 shadow-inner transition-transform group-hover:scale-105">
-                  <svg viewBox="0 0 24 24" class="w-7 h-7 sm:w-8 sm:h-8" fill="#f59e0b" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M4 17.5h16v1.8H4V17.5zm.8-8.7l3.4 3.7 3.8-6.5 3.8 6.5 3.4-3.7.8 10.7H4L4.8 8.8z"/>
-                  </svg>
+                  <svg viewBox="0 0 24 24" class="w-7 h-7 sm:w-8 sm:h-8" fill="none" stroke="#a9bddb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8l4 4-8 12L4 8l4-4Z"/><path d="m4 8 8 2 8-2M12 10v10"/></svg>
                 </div>
                 <span class="text-white font-bold text-[13px] sm:text-[14px] tracking-normal text-center leading-tight whitespace-nowrap">ভিআইপি এলাকা</span>
               </button>
@@ -2126,9 +2154,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
               <!-- Card 2: চলমান মিশন -->
               <button type="button" class="home-shortcut-card group flex flex-col items-center justify-center pt-4 pb-3.5 px-2 rounded-2xl bg-[#081637]/95 border border-[#162e5e] hover:border-[#35c6e7]/50 active:scale-95 transition-all duration-200 cursor-pointer shadow-lg" data-panel="tasks" aria-label="চলমান মিশন">
                 <div class="w-13 h-13 sm:w-14 sm:h-14 rounded-2xl bg-[#122e35] flex items-center justify-center mb-2.5 shadow-inner transition-transform group-hover:scale-105">
-                  <svg viewBox="0 0 24 24" class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="#20c997" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
-                    <polygon points="7 4 19 12 7 20 7 4" fill="none"/>
-                  </svg>
+                  <svg viewBox="0 0 24 24" class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="#a9bddb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8 12 2.5 2.5L16 9"/></svg>
                 </div>
                 <span class="text-white font-bold text-[13px] sm:text-[14px] tracking-normal text-center leading-tight whitespace-nowrap">চলমান মিশন</span>
               </button>
@@ -2136,10 +2162,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
               <!-- Card 3: ম্যানেজার -->
               <button type="button" class="home-shortcut-card group flex flex-col items-center justify-center pt-4 pb-3.5 px-2 rounded-2xl bg-[#081637]/95 border border-[#162e5e] hover:border-[#35c6e7]/50 active:scale-95 transition-all duration-200 cursor-pointer shadow-lg" id="home-manager-btn" data-panel="customer-service" aria-label="ম্যানেজার">
                 <div class="w-13 h-13 sm:w-14 sm:h-14 rounded-2xl bg-[#14234d] flex items-center justify-center mb-2.5 shadow-inner transition-transform group-hover:scale-105">
-                  <svg viewBox="0 0 24 24" class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="#3b82f6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="12" cy="8" r="4"/>
-                    <path d="M5.5 20c0-3.5 2.9-6.5 6.5-6.5s6.5 3 6.5 6.5"/>
-                  </svg>
+                  <svg viewBox="0 0 24 24" class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="#a9bddb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13v-2a8 8 0 0 1 16 0v2"/><path d="M4 13h3v6H6a2 2 0 0 1-2-2v-4Zm16 0h-3v6h1a2 2 0 0 0 2-2v-4ZM17 19a6 6 0 0 1-5 2h-1"/></svg>
                 </div>
                 <span class="text-white font-bold text-[13px] sm:text-[14px] tracking-normal text-center leading-tight whitespace-nowrap">ম্যানেজার</span>
               </button>
@@ -2179,7 +2202,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             </div>
 
             <div class="home-members-heading flex items-center gap-2 px-2 py-2 text-sm font-bold">
-              <span aria-hidden="true">♟</span>
+              <span aria-hidden="true" class="home-members-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
               <h2>সদস্যদের আপডেট</h2>
             </div>
             <div class="home-member-list" style="border-color: var(--color-profile-border);" aria-label="সাম্প্রতিক সদস্য আপডেট">
