@@ -15,6 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
   <script src="https://cdn.tailwindcss.com"></script>
 <style>#profit-history-panel{font-family:'Plus Jakarta Sans','Hind Siliguri','Cairo',-apple-system,BlinkMacSystemFont,sans-serif;-webkit-font-smoothing:antialiased}#profit-history-panel .profit-num{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;font-variant-numeric:tabular-nums}#profit-history-filters{scrollbar-width:none;-ms-overflow-style:none}#profit-history-filters::-webkit-scrollbar{display:none}.dashboard-shell:has(#profit-history-panel:not([hidden]))>header{display:none!important}</style>
@@ -6033,5 +6034,111 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 
   <script src="/i18n.js?v=20261121zc" defer></script>
   <script src="/app.js?v=20261121zj" defer></script>
-  </body>
+  
+<style id="pw-m3-theme">
+/* PW NEW MEDIA — Material Design 3 (dark scheme). Same palette and content; this layer only changes colour roles, shape, state layers and motion. No sizes, spacing or breakpoints are changed. */
+:root{
+--md-surface:#081836;--md-container-low:#0b1d42;--md-container:#0e2250;--md-container-high:#12295c;--md-container-highest:#173266;
+--md-primary:#1877f2;--md-on-primary:#fff;--md-primary-container:#1b3e85;--md-on-primary-container:#d6e6ff;
+--md-tertiary:#35c6e7;--md-on-surface:#e9f2ff;--md-on-surface-variant:#9eb6dc;
+--md-outline:#5c6e94;--md-outline-variant:rgba(148,172,210,.2);
+--md-shape-xs:4px;--md-shape-s:8px;--md-shape-m:12px;--md-shape-l:16px;--md-shape-xl:28px;--md-shape-full:999px;
+--md-ease:cubic-bezier(.2,0,0,1);
+--md-font:Inter,'Noto Sans Bengali','Hind Siliguri','Noto Sans Arabic','Cairo',system-ui,-apple-system,'Segoe UI',sans-serif;--font-body:var(--md-font)
+}
+html body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+/* Typography: one family everywhere (Inter for Latin and numerals, Noto Sans Bengali for Bangla), tabular numerals, calmer weights */
+html body,html body *{font-family:var(--md-font)!important}
+html body :is(.font-mono,.profit-num,.tabular-nums,[class*="font-mono"],code,kbd,samp){font-variant-numeric:tabular-nums lining-nums;font-feature-settings:"tnum" 1,"lnum" 1,"cv11" 1}
+html body :is(.font-bold,.font-extrabold,.font-black,b,strong,th,h1,h2,h3){font-weight:600}
+html body :is(.font-extrabold,.font-black){font-weight:700}
+html body :is(.font-semibold,.font-medium){font-weight:500}
+html body :is(.font-semibold):is(h1,h2,h3,button,[class*="text-base"],[class*="text-lg"],[class*="text-xl"]){font-weight:600}
+html body :is(button,[role=button],.btn,a.btn){letter-spacing:.01em}
+html body :is(.uppercase){letter-spacing:.04em}
+html body :is(button,a,article,[role=button],label){transition-timing-function:var(--md-ease)}
+
+/* Surfaces: tonal, one flat plane per screen */
+html body section.dashboard-panel[style*="gradient"]{background:var(--md-surface)!important}
+
+/* Elevation is tonal, not shadow */
+html body :is([class*="shadow"],.profile-extra-card,.my-pass-balance,.site-action-sheet,.mission-submit-info,.team-update-ticker,.team-update-window,.hall-level-room,.mission-record-card,.phone-register-shell,.phone-register-submit,.registration-orbit-core,.salary-page-wrap,.platform-task-accept,.home-cert-card,#home-panel .home-cert-card,#records-panel>article,#records-panel .vip-card-cta,#records-panel .vip-reel-card,#login-view #login-submit-btn,#register-form>.phone-register-submit,#tasks-panel .mission-submit-button,#tasks-panel .mission-record-card,.profile-extra-card:hover,.hall-level-room:hover,#records-panel>article:hover,#login-view #login-submit-btn:hover,#landing-view .cf,#landing-view .btn.p,#landing-view .cta .btn,#landing-view .hero .btn,#landing-view .nv){box-shadow:none!important}
+html body [class*="drop-shadow"],html body .registration-orbit-core span{filter:none!important;text-shadow:none!important}
+html body div.absolute[class*=" blur-"],html body .pw-holo-scan,html body .pw-team-center-glow,html body .pw-team-streak-top,html body .pw-team-streak-bottom{opacity:0!important;animation:none!important}
+
+/* Gradients become the solid base colour of the same element */
+html body [class*="bg-gradient-to-"]{--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-from)!important}
+html body :is(.phone-register-submit,#register-form>.phone-register-submit,#tasks-panel .mission-submit-button,.mission-record-card .mission-submit-button){background:var(--md-primary)!important}
+html body .home-section-heading,html body .phone-register-hero{background:transparent!important}
+html body #landing-view h1 em{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;color:var(--a)!important}
+
+/* Buttons: filled = full-round pill with state layers; outlined = 1px outline */
+html body :is(button[type=submit],button[class*="bg-gradient-to-"],button[class~="bg-[#1877f2]"],button[class~="bg-[#0088ff]"],button[class~="bg-[#10b981]"],button[class~="bg-[#1264c9]"],#login-view #login-submit-btn,.phone-register-submit,#register-form>.phone-register-submit,.platform-task-accept,#tasks-panel .mission-submit-button,.mission-record-card .mission-submit-button,.mission-record-card .mission-cancel-button,#records-panel .package-cta,#landing-view .btn,a.btn){border-radius:var(--md-shape-full)!important}
+html body :is(button[type=submit],button[class*="bg-gradient-to-"],#login-view #login-submit-btn,.phone-register-submit,.platform-task-accept,#landing-view .btn.p):hover:not(:disabled){filter:brightness(1.08)}
+html body :is(button[type=submit],button[class*="bg-gradient-to-"],#login-view #login-submit-btn,.phone-register-submit,.platform-task-accept,#landing-view .btn.p):active:not(:disabled){filter:brightness(1.16);transform:none}
+html body #landing-view .btn:not(.p){border-color:var(--md-outline)!important;color:var(--md-on-surface)}
+html body #landing-view .btn:not(.p):hover{background:rgba(233,242,255,.08)}
+
+/* Filled cards: tonal container, no outline, medium/large shape */
+html body :is(div,article,section,li,aside,label):is([class~="bg-[#03091e]"],[class~="bg-[#030d24]"],[class~="bg-[#030d29]"],[class~="bg-[#040b1e]"],[class~="bg-[#040e29]"],[class~="bg-[#050f28]"],[class~="bg-[#05112e]"],[class~="bg-[#051133]"],[class~="bg-[#051236]"],[class~="bg-[#06122e]"],[class~="bg-[#06143b]"],[class~="bg-[#06153a]"],[class~="bg-[#06173d]"],[class~="bg-[#071230]"],[class~="bg-[#071638]"],[class~="bg-[#071a48]"],[class~="bg-[#071b50]"],[class~="bg-[#081636]"],[class~="bg-[#08173d]"],[class~="bg-[#091f50]"],[class~="bg-[#092055]"],[class~="bg-[#0a1738]"],[class~="bg-[#0a1747]"],[class~="bg-[#0a1b42]"],[class~="bg-[#0b1730]"],[class~="bg-[#0b2363]"],[class~="bg-[#0b245c]"],[class~="bg-[#0c2357]"],[class~="bg-[#0d2253]"],[class~="bg-[#0d2766]"],[class~="bg-[#0e2456]"],[class~="bg-[#0e2764]"],[class~="bg-[#0e2a66]"],[class~="bg-[#102358]"],[class~="bg-[#112255]"],[class~="bg-[#12244a]"],[class~="bg-[#122e35]"],[class~="bg-[#141e3c]"],[class~="bg-[#142247]"],[class~="bg-[#14234d]"],[class~="bg-[#14264e]"],[class~="bg-[#14285c]"],[class~="bg-[#1b2e5e]"]):not([class*="rounded-full"]):not([class*="fixed"]):not([class*="sticky"]):not([class*="absolute"]){background-color:var(--md-container)!important;box-shadow:none!important}
+html body :is(div,article,section,li,aside,label):is([class~="bg-[#03091e]"],[class~="bg-[#030d24]"],[class~="bg-[#030d29]"],[class~="bg-[#040b1e]"],[class~="bg-[#040e29]"],[class~="bg-[#050f28]"],[class~="bg-[#05112e]"],[class~="bg-[#051133]"],[class~="bg-[#051236]"],[class~="bg-[#06122e]"],[class~="bg-[#06143b]"],[class~="bg-[#06153a]"],[class~="bg-[#06173d]"],[class~="bg-[#071230]"],[class~="bg-[#071638]"],[class~="bg-[#071a48]"],[class~="bg-[#071b50]"],[class~="bg-[#081636]"],[class~="bg-[#08173d]"],[class~="bg-[#091f50]"],[class~="bg-[#092055]"],[class~="bg-[#0a1738]"],[class~="bg-[#0a1747]"],[class~="bg-[#0a1b42]"],[class~="bg-[#0b1730]"],[class~="bg-[#0b2363]"],[class~="bg-[#0b245c]"],[class~="bg-[#0c2357]"],[class~="bg-[#0d2253]"],[class~="bg-[#0d2766]"],[class~="bg-[#0e2456]"],[class~="bg-[#0e2764]"],[class~="bg-[#0e2a66]"],[class~="bg-[#102358]"],[class~="bg-[#112255]"],[class~="bg-[#12244a]"],[class~="bg-[#122e35]"],[class~="bg-[#141e3c]"],[class~="bg-[#142247]"],[class~="bg-[#14234d]"],[class~="bg-[#14264e]"],[class~="bg-[#14285c]"],[class~="bg-[#1b2e5e]"]) :is(div,article,section,li,aside,label):is([class~="bg-[#03091e]"],[class~="bg-[#030d24]"],[class~="bg-[#030d29]"],[class~="bg-[#040b1e]"],[class~="bg-[#040e29]"],[class~="bg-[#050f28]"],[class~="bg-[#05112e]"],[class~="bg-[#051133]"],[class~="bg-[#051236]"],[class~="bg-[#06122e]"],[class~="bg-[#06143b]"],[class~="bg-[#06153a]"],[class~="bg-[#06173d]"],[class~="bg-[#071230]"],[class~="bg-[#071638]"],[class~="bg-[#071a48]"],[class~="bg-[#071b50]"],[class~="bg-[#081636]"],[class~="bg-[#08173d]"],[class~="bg-[#091f50]"],[class~="bg-[#092055]"],[class~="bg-[#0a1738]"],[class~="bg-[#0a1747]"],[class~="bg-[#0a1b42]"],[class~="bg-[#0b1730]"],[class~="bg-[#0b2363]"],[class~="bg-[#0b245c]"],[class~="bg-[#0c2357]"],[class~="bg-[#0d2253]"],[class~="bg-[#0d2766]"],[class~="bg-[#0e2456]"],[class~="bg-[#0e2764]"],[class~="bg-[#0e2a66]"],[class~="bg-[#102358]"],[class~="bg-[#112255]"],[class~="bg-[#12244a]"],[class~="bg-[#122e35]"],[class~="bg-[#141e3c]"],[class~="bg-[#142247]"],[class~="bg-[#14234d]"],[class~="bg-[#14264e]"],[class~="bg-[#14285c]"],[class~="bg-[#1b2e5e]"]):not([class*="rounded-full"]):not([class*="fixed"]):not([class*="sticky"]):not([class*="absolute"]){background-color:var(--md-container-high)!important}
+html body :is(div,article,section,li,aside,label):is([class~="bg-[#03091e]"],[class~="bg-[#030d24]"],[class~="bg-[#030d29]"],[class~="bg-[#040b1e]"],[class~="bg-[#040e29]"],[class~="bg-[#050f28]"],[class~="bg-[#05112e]"],[class~="bg-[#051133]"],[class~="bg-[#051236]"],[class~="bg-[#06122e]"],[class~="bg-[#06143b]"],[class~="bg-[#06153a]"],[class~="bg-[#06173d]"],[class~="bg-[#071230]"],[class~="bg-[#071638]"],[class~="bg-[#071a48]"],[class~="bg-[#071b50]"],[class~="bg-[#081636]"],[class~="bg-[#08173d]"],[class~="bg-[#091f50]"],[class~="bg-[#092055]"],[class~="bg-[#0a1738]"],[class~="bg-[#0a1747]"],[class~="bg-[#0a1b42]"],[class~="bg-[#0b1730]"],[class~="bg-[#0b2363]"],[class~="bg-[#0b245c]"],[class~="bg-[#0c2357]"],[class~="bg-[#0d2253]"],[class~="bg-[#0d2766]"],[class~="bg-[#0e2456]"],[class~="bg-[#0e2764]"],[class~="bg-[#0e2a66]"],[class~="bg-[#102358]"],[class~="bg-[#112255]"],[class~="bg-[#12244a]"],[class~="bg-[#122e35]"],[class~="bg-[#141e3c]"],[class~="bg-[#142247]"],[class~="bg-[#14234d]"],[class~="bg-[#14264e]"],[class~="bg-[#14285c]"],[class~="bg-[#1b2e5e]"]):is([class~="h-10"],[class~="h-11"],[class~="h-12"],[class~="h-14"],[class~="h-16"],[class~="h-5"],[class~="h-6"],[class~="h-7"],[class~="h-8"],[class~="h-9"],[class~="h-[17px]"],[class~="h-[18px]"],[class~="h-[20px]"],[class~="h-[21px]"],[class~="h-[2px]"],[class~="h-[46px]"],[class~="h-[54px]"],[class~="h-[56px]"]):not([class*="rounded-full"]):not([class*="fixed"]):not([class*="sticky"]):not([class*="absolute"]){background-color:var(--md-container-high)!important;border-radius:var(--md-shape-m)!important}
+html body :is(div,article,section,li,aside,label):is([class~="border"],[class~="border-2"]):is([class~="border-[#08173d]"],[class~="border-[#0d2156]/60"],[class~="border-[#0e214f]"],[class~="border-[#0f245a]"],[class~="border-[#102450]"],[class~="border-[#122e6b]"],[class~="border-[#123b8d]"],[class~="border-[#123b8d]/70"],[class~="border-[#123b8d]/75"],[class~="border-[#123b8d]/80"],[class~="border-[#132247]"],[class~="border-[#132757]"],[class~="border-[#132757]/80"],[class~="border-[#13285c]"],[class~="border-[#14285c]"],[class~="border-[#142c62]/70"],[class~="border-[#143270]"],[class~="border-[#143a75]"],[class~="border-[#152750]"],[class~="border-[#162e5e]"],[class~="border-[#162e66]"],[class~="border-[#16316e]"],[class~="border-[#173a7d]"],[class~="border-[#1b3469]"],[class~="border-[#1b3e85]"],[class~="border-[#1b4391]"],[class~="border-[#1d3b7a]"],[class~="border-[#1e3c7b]"],[class~="border-[#1e428c]/85"],[class*="border-white/"],[class*="border-cyan-"],[class*="border-sky-"],[class*="border-[#38bdf8]"],[class*="border-[#35c6e7]"]):not([class*="rounded-full"]):not([class*="fixed"]){border-color:transparent!important}
+html body :is(div,article,section,li,aside,label):is([class~="border-[#08173d]"],[class~="border-[#0d2156]/60"],[class~="border-[#0e214f]"],[class~="border-[#0f245a]"],[class~="border-[#102450]"],[class~="border-[#122e6b]"],[class~="border-[#123b8d]"],[class~="border-[#123b8d]/70"],[class~="border-[#123b8d]/75"],[class~="border-[#123b8d]/80"],[class~="border-[#132247]"],[class~="border-[#132757]"],[class~="border-[#132757]/80"],[class~="border-[#13285c]"],[class~="border-[#14285c]"],[class~="border-[#142c62]/70"],[class~="border-[#143270]"],[class~="border-[#143a75]"],[class~="border-[#152750]"],[class~="border-[#162e5e]"],[class~="border-[#162e66]"],[class~="border-[#16316e]"],[class~="border-[#173a7d]"],[class~="border-[#1b3469]"],[class~="border-[#1b3e85]"],[class~="border-[#1b4391]"],[class~="border-[#1d3b7a]"],[class~="border-[#1e3c7b]"],[class~="border-[#1e428c]/85"]):is([class~="border-b"],[class~="border-t"],[class~="border-y"],[class~="border-l-2"]){border-color:var(--md-outline-variant)!important}
+html body div[style*="gradient"][class~="border"]:not([class*="rounded-full"]):not([class*="absolute"]){background:var(--md-container)!important;border-color:transparent!important;box-shadow:none!important}
+html body :is(.my-pass-balance,.team-update-ticker,.profile-extra-card,#home-panel .home-mission-card,#home-panel .home-shortcut-card,#records-panel>article,#tasks-panel .mission-record-card,.mission-submit-info,.salary-pay){background:var(--md-container)!important;border-color:transparent!important;border-radius:var(--md-shape-m)!important;box-shadow:none!important}
+html body :is(.profile-extra-card,#home-panel .home-mission-card,#home-panel .home-shortcut-card):hover{background:var(--md-container-high)!important;border-color:transparent!important}
+html body #home-panel .pw-hero-banner-container{border-color:transparent!important;border-radius:var(--md-shape-l)!important;box-shadow:none!important}
+html body #home-panel .home-cert-card{border-radius:var(--md-shape-m)!important}
+html body :is(.home-member-badge,#home-panel .home-member-badge,.hall-lock-badge){border-radius:var(--md-shape-s)!important}
+
+/* Hall: tonal level cards, tier colour tints the container */
+html body #vip-panel article.hall-package[style*="#2b7ef0"]{--tier:#4c93f5}
+html body #vip-panel article.hall-package[style*="#b8c2ce"]{--tier:#c3ccd8}
+html body #vip-panel article.hall-package[style*="#f29d1d"]{--tier:#f2a93b}
+html body #vip-panel article.hall-package[style*="#374cb0"]{--tier:#8193f2}
+html body #vip-panel article.hall-package[style*="#3dbda9"]{--tier:#45c9b3}
+html body #vip-panel article.hall-package[style*="#363a42"]{--tier:#a3acba}
+html body #vip-panel article.hall-package[style*="#5e43c2"]{--tier:#a48df2}
+html body #vip-panel article.hall-package{background:color-mix(in srgb,var(--tier,#4c93f5) 20%,var(--md-container))!important;border-radius:var(--md-shape-m)!important;box-shadow:none!important;transform:none;transition:background-color .2s var(--md-ease)}
+html body #vip-panel article.hall-package::after{display:none!important}
+html body #vip-panel article.hall-package:is(:hover,:focus-visible):not([aria-disabled=true]){transform:none;border-color:transparent!important;background:color-mix(in srgb,var(--tier,#4c93f5) 28%,var(--md-container))!important}
+html body #vip-panel article.hall-package:active{transform:scale(.98)}
+html body #vip-panel article.hall-package>p:first-of-type{color:var(--md-on-surface)!important}
+html body #vip-panel article.hall-package .hall-daily-work{color:var(--md-on-surface-variant)!important}
+html body #vip-panel article.hall-package .hall-daily-work strong{color:var(--tier,#fff)!important;font-weight:700!important}
+html body #vip-panel .hall-current-tag{background:var(--tier,#35c6e7)!important;color:#08173a!important;border-radius:var(--md-shape-s)!important;font-weight:600!important}
+
+/* Text fields: filled on login/register wrappers, outlined elsewhere */
+html body #login-view .field-box-wrapper{background:var(--md-container-highest)!important;border-radius:var(--md-shape-xs) var(--md-shape-xs) 0 0!important;border-bottom:2px solid var(--md-outline)!important}
+html body #login-view .field-box-wrapper:focus-within{background:var(--md-container-highest)!important;border-bottom-color:var(--md-tertiary)!important;box-shadow:none!important}
+html body #login-form .auth-input,html body #register-form .auth-input{background:transparent!important}
+html body :is(input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=file]):not([type=hidden]):not([type=submit]),textarea):not(.auth-input):not([class*="bg-transparent"]){border-radius:var(--md-shape-xs)}
+html body :is(.mission-submit-link-input,.mission-submit-comment,#withdraw-sheet-amount,#withdraw-sheet-fund-password):focus{border-color:var(--md-primary)!important;box-shadow:0 0 0 1px var(--md-primary)!important}
+
+/* Navigation bar: surface container, pill active indicator */
+html body #dashboard-bottom-nav{background:var(--md-container-low)!important;border-top:0!important;box-shadow:none!important;-webkit-backdrop-filter:none;backdrop-filter:none}
+html body #dashboard-bottom-nav .dashboard-nav-item{border-radius:var(--md-shape-m)}
+html body #dashboard-bottom-nav .dashboard-nav-item[aria-current="page"]::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:4rem;height:2rem;z-index:-1;border-radius:var(--md-shape-full);background:var(--md-primary-container)!important;box-shadow:none!important}
+html body #dashboard-bottom-nav .dashboard-nav-item[aria-current="page"],html body #dashboard-bottom-nav .dashboard-nav-item[aria-current="page"] .dashboard-nav-svg{color:var(--md-on-primary-container)!important;stroke:var(--md-on-primary-container)!important;transform:none;filter:none!important}
+html body #dashboard-bottom-nav .dashboard-nav-item .dashboard-nav-svg{filter:none!important}
+
+/* Dialogs, sheets, snackbar */
+html body .site-action-backdrop{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(4,11,30,.6)}
+html body .site-action-sheet{background:var(--md-container-low)!important;border:0!important;border-radius:var(--md-shape-xl) var(--md-shape-xl) 0 0}
+html body div[class*="rounded-t-[28px]"][style*="gradient"],html body div[class*="rounded-t-[26px]"][style*="gradient"]{background:var(--md-container-low)!important;border-color:transparent!important}
+html body #inline-recharge-drawer{background:var(--md-container-high)!important;border-color:transparent!important;border-radius:var(--md-shape-xl)!important}
+html body #language-picker-modal{background:rgba(4,14,43,.82)!important;-webkit-backdrop-filter:none;backdrop-filter:none}
+html body #language-picker-modal .lang-option-card{background:var(--md-container-high);border:0;border-radius:var(--md-shape-m)}
+html body #language-picker-modal .lang-option-card:hover{background:var(--md-container-highest);border:0}
+html body #language-picker-modal .lang-option-card.is-selected{background:var(--md-primary-container);border:0;box-shadow:none}
+html body #language-picker-modal .lang-option-card.is-selected .lang-radio-dot{box-shadow:none}
+html body .task-center-toast-bubble{background:var(--md-container-highest)!important;border:0!important;border-radius:var(--md-shape-xs)!important}
+
+/* Calmer accent text and visible keyboard focus */
+html body [class~="text-[#38bdf8]"],html body [class~="text-[#35c6e7]"]{color:#5ec4e6}
+html body :is(a,button,input,select,textarea,[tabindex]):focus-visible{outline:3px solid var(--md-tertiary);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html body :is(button,a,article,[role=button],label){transition-duration:1ms!important}}
+</style>
+</body>
 </html>
